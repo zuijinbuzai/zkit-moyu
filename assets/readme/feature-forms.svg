@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="forms-title forms-desc">
   <title id="forms-title">ZKit 的三种形态：桌面常驻、工作台、应用中心</title>
-  <desc id="forms-desc">ZKit 同时以三种形态存在：底部 Dock 与悬浮球常驻桌面，可摆放 21 个小组件；工作台一屏展示日历、时钟、进程、番茄钟并共用 13 类搜索；应用中心按工具、游戏、资讯、小组件、系统应用归档 46 款工具。三者共用同一份本机数据，不登录也能用。</desc>
+  <desc id="forms-desc">ZKit 同时以三种形态存在：底部 Dock 与悬浮球常驻桌面，可摆放 25 个小组件；工作台一屏展示日历、时钟、进程、番茄钟并共用 13 类搜索；应用中心按工具、游戏、资讯、小组件、系统应用归档 48 款工具。三者共用同一份本机数据，不登录也能用。</desc>
 
   <defs>
     <linearGradient id="forms-bg" x1="0" y1="0" x2="1" y2="1">
@@ -46,7 +46,7 @@
       </g>
 
       <text x="66" y="282" font-size="18" fill="#F6E8EE">Dock 与悬浮球常驻桌面</text>
-      <text x="66" y="312" font-size="18" fill="#9C8292">21 个小组件可贴边、调透明度</text>
+      <text x="66" y="312" font-size="18" fill="#9C8292">25 个小组件可贴边、调透明度</text>
     </g>
 
     <!-- 02 工作台 -->
@@ -137,7 +137,7 @@
         <circle cx="1068" cy="246" r="7"/>
       </g>
 
-      <text x="834" y="282" font-size="18" fill="#F6E8EE">79 个应用，五个分类</text>
+      <text x="834" y="282" font-size="18" fill="#F6E8EE">113 个应用，五个分类</text>
       <text x="834" y="312" font-size="18" fill="#9C8292">名称、拼音、首字母都能搜</text>
     </g>
 

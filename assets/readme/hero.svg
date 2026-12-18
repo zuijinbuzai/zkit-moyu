@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="hero-title hero-desc">
   <title id="hero-title">ZKit — 装进 uTools 的桌面效率中枢</title>
-  <desc id="hero-desc">ZKit 把工作台、46 款工具、资讯行情、桌面组件和 27 款小游戏收进同一个 uTools 窗口，底部 Dock 常驻桌面，数据默认留在本机，支持 Windows、macOS 与 Linux。</desc>
+  <desc id="hero-desc">ZKit 把工作台、48 款工具、资讯行情、25 个桌面小组件和 34 款小游戏收进同一个 uTools 窗口，底部 Dock 常驻桌面，数据默认留在本机，支持 Windows、macOS 与 Linux。</desc>
 
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -40,9 +40,9 @@
     <rect x="0" y="72" width="48" height="4" rx="2" fill="#F5455C"/>
     <text x="0" y="120" font-size="20" letter-spacing="1.6" fill="#FF9EB5">UTOOLS 插件 · 本地运行 · 装上就能用</text>
     <text x="-3" y="224" font-size="88" font-weight="700" fill="#FFFFFF">ZKit</text>
-    <text x="0" y="286" font-size="28" fill="#F6E8EE">工作台 · 46 款工具 · 资讯行情</text>
+    <text x="0" y="286" font-size="28" fill="#F6E8EE">工作台 · 48 款工具 · 资讯行情</text>
     <text x="0" y="328" font-size="28" fill="#F6E8EE">桌面组件与小游戏，一个窗口全收</text>
-    <text x="0" y="384" font-size="19" letter-spacing="0.4" fill="#C4A9B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">46 款工具 · 20+ 资讯源 · 27 款游戏</text>
+    <text x="0" y="384" font-size="19" letter-spacing="0.4" fill="#C4A9B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">48 款工具 · 20+ 资讯源 · 34 款游戏 · 25 个小组件</text>
     <text x="0" y="416" font-size="19" letter-spacing="0.6" fill="#9C8292" font-family="ui-monospace, SFMono-Regular, Menlo, monospace">WINDOWS / MACOS / LINUX · 数据留在本机</text>
   </g>
 
